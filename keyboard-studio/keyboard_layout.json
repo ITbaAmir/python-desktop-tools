@@ -1,0 +1,243 @@
+{
+  "layout_name": "Amir Custom Persian",
+  "language_name": "Persian - Amir Custom",
+  "locale_name": "fa-IR",
+  "locale_id": "00000429",
+  "keyboard_id": "AmirFa",
+  "keys": {
+    "10": {
+      "scan": "10",
+      "vk": "Q",
+      "label": "Q",
+      "normal": "q",
+      "shift": "Q",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "11": {
+      "scan": "11",
+      "vk": "W",
+      "label": "W",
+      "normal": "w",
+      "shift": "W",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "12": {
+      "scan": "12",
+      "vk": "E",
+      "label": "E",
+      "normal": "e",
+      "shift": "E",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "13": {
+      "scan": "13",
+      "vk": "R",
+      "label": "R",
+      "normal": "r",
+      "shift": "R",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "14": {
+      "scan": "14",
+      "vk": "T",
+      "label": "T",
+      "normal": "t",
+      "shift": "T",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "15": {
+      "scan": "15",
+      "vk": "Z",
+      "label": "Z",
+      "normal": "z",
+      "shift": "Z",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "16": {
+      "scan": "16",
+      "vk": "U",
+      "label": "U",
+      "normal": "u",
+      "shift": "U",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "17": {
+      "scan": "17",
+      "vk": "I",
+      "label": "I",
+      "normal": "i",
+      "shift": "I",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "18": {
+      "scan": "18",
+      "vk": "O",
+      "label": "O",
+      "normal": "o",
+      "shift": "O",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "19": {
+      "scan": "19",
+      "vk": "P",
+      "label": "P",
+      "normal": "p",
+      "shift": "P",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "1E": {
+      "scan": "1E",
+      "vk": "A",
+      "label": "A",
+      "normal": "a",
+      "shift": "A",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "1F": {
+      "scan": "1F",
+      "vk": "S",
+      "label": "S",
+      "normal": "s",
+      "shift": "S",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "20": {
+      "scan": "20",
+      "vk": "D",
+      "label": "D",
+      "normal": "d",
+      "shift": "D",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "21": {
+      "scan": "21",
+      "vk": "F",
+      "label": "F",
+      "normal": "f",
+      "shift": "F",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "22": {
+      "scan": "22",
+      "vk": "G",
+      "label": "G",
+      "normal": "g",
+      "shift": "G",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "23": {
+      "scan": "23",
+      "vk": "H",
+      "label": "H",
+      "normal": "ه",
+      "shift": "ح",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "24": {
+      "scan": "24",
+      "vk": "J",
+      "label": "J",
+      "normal": "j",
+      "shift": "J",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "25": {
+      "scan": "25",
+      "vk": "K",
+      "label": "K",
+      "normal": "k",
+      "shift": "K",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "26": {
+      "scan": "26",
+      "vk": "L",
+      "label": "L",
+      "normal": "l",
+      "shift": "L",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "2C": {
+      "scan": "2C",
+      "vk": "Y",
+      "label": "Y",
+      "normal": "y",
+      "shift": "Y",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "2D": {
+      "scan": "2D",
+      "vk": "X",
+      "label": "X",
+      "normal": "x",
+      "shift": "X",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "2E": {
+      "scan": "2E",
+      "vk": "C",
+      "label": "C",
+      "normal": "c",
+      "shift": "C",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "2F": {
+      "scan": "2F",
+      "vk": "V",
+      "label": "V",
+      "normal": "v",
+      "shift": "V",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "30": {
+      "scan": "30",
+      "vk": "B",
+      "label": "B",
+      "normal": "b",
+      "shift": "B",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "31": {
+      "scan": "31",
+      "vk": "N",
+      "label": "N",
+      "normal": "n",
+      "shift": "N",
+      "altgr": "",
+      "shift_altgr": ""
+    },
+    "32": {
+      "scan": "32",
+      "vk": "M",
+      "label": "M",
+      "normal": "m",
+      "shift": "M",
+      "altgr": "",
+      "shift_altgr": ""
+    }
+  }
+}

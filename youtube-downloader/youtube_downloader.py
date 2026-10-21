@@ -38,6 +38,90 @@
 # or are otherwise allowed to download.
 # ============================================================
 
+# ============================================================
+# PSEUDOCODE / PROGRAM DESCRIPTION
+# ============================================================
+#
+# PROGRAM: Windows Keyboard Layout Studio
+#
+# PURPOSE:
+# Create and edit a custom Windows keyboard layout.
+# The user can decide which character each physical key
+# should produce.
+#
+# EXAMPLE:
+# H            -> ه
+# Shift + H    -> ح
+#
+# PROGRAM FLOW:
+#
+# 1. Start the application.
+#
+# 2. Create a graphical user interface (GUI) with:
+#    - Keyboard preview
+#    - Layout information
+#    - Normal / Shift / AltGr / Shift+AltGr modes
+#    - Key editor
+#    - Save and open functions
+#    - KLC export function
+#
+# 3. Display a German QWERTZ keyboard as the starting layout.
+#
+# 4. Allow the user to click directly on a character key.
+#
+# 5. When a key is selected:
+#    - Show the physical key information.
+#    - Show the current Normal character.
+#    - Show the current Shift character.
+#    - Show the current AltGr character.
+#    - Show the current Shift+AltGr character.
+#
+# 6. Allow the user to change the selected key.
+#
+#    Example:
+#    Normal       = ه
+#    Shift        = ح
+#    AltGr        = خ
+#    Shift+AltGr  = ع
+#
+# 7. Save the changes in the keyboard layout data.
+#
+# 8. Allow the user to save the complete layout as a JSON
+#    project file so it can be edited again later.
+#
+# 9. Allow the user to load an existing JSON keyboard project.
+#
+# 10. Convert the custom keyboard layout into a .KLC file.
+#
+# 11. The .KLC file can be opened with Microsoft Keyboard
+#     Layout Creator (MSKLC).
+#
+# 12. MSKLC can build the custom layout into a Windows
+#     keyboard-layout installation package.
+#
+# 13. After installation, Windows can use the custom layout
+#     like another keyboard layout.
+#
+# 14. The user can switch between keyboard layouts in Windows,
+#     for example:
+#
+#     German keyboard
+#          ↓
+#     Windows + Space
+#          ↓
+#     Custom Persian keyboard
+#
+# 15. The physical keyboard remains unchanged.
+#     Only the character output of the selected Windows
+#     keyboard layout changes.
+#
+# IMPORTANT:
+# This program does NOT continuously intercept keyboard
+# input in the background. It creates a Windows keyboard
+# layout definition that can be installed and selected
+# through Windows.
+#
+# ============================================================
 
 import tkinter as tk
 
